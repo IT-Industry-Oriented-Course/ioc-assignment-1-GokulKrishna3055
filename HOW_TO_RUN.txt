@@ -1,0 +1,67 @@
+═══════════════════════════════════════════════════════════════
+  Clinical Workflow Automation Agent - How to Run
+═══════════════════════════════════════════════════════════════
+
+🎯 USER INPUT WITH JSON OUTPUT (Recommended for Your Use Case)
+═══════════════════════════════════════════════════════════════
+
+1. Install dependencies:
+   pip install -r requirements.txt
+
+2. Run with your input (returns JSON):
+   python run_with_input.py "Schedule a cardiology follow-up for patient Ravi Kumar next week and check insurance eligibility"
+
+   This will process your request and output the result in JSON format!
+
+3. Alternative - Using main script:
+   python main.py --json "your request here"
+
+═══════════════════════════════════════════════════════════════
+
+AUTOMATED DEMO (No Input Required)
+═══════════════════════════════════════════════════════════════
+
+1. Install dependencies:
+   pip install -r requirements.txt
+
+2. Run the automated demo:
+   python run_demo.py
+   
+   OR on Windows, double-click:
+   run_demo.bat
+
+That's it! The demo will automatically run through all examples.
+
+═══════════════════════════════════════════════════════════════
+
+ALTERNATIVE WAYS TO RUN
+═══════════════════════════════════════════════════════════════
+
+Option 1: Run main.py (will auto-run demo if no input)
+   python main.py
+
+Option 2: Run with a specific request
+   python main.py "Search for patient Ravi Kumar"
+
+Option 3: Interactive mode
+   python main.py --interactive
+
+Option 4: Dry-run mode (safe testing)
+   python main.py --dry-run "Book an appointment"
+
+═══════════════════════════════════════════════════════════════
+
+WHAT THE DEMO SHOWS
+═══════════════════════════════════════════════════════════════
+
+✓ Patient search functionality
+✓ Insurance eligibility checking
+✓ Finding available appointments
+✓ Complete appointment scheduling workflow
+✓ Safety features (refusing medical advice)
+✓ Audit logging
+
+All actions are logged to: clinical_agent_audit.log
+
+═══════════════════════════════════════════════════════════════
+

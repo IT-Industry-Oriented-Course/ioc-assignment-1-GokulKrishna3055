@@ -1,0 +1,6 @@
+"""Main entry point - runs the demo automatically."""
+from run_demo import run_demo
+
+if __name__ == "__main__":
+    run_demo()
+
